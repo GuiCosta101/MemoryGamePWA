@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/login.css">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#F29C11">
+    <!-- PWA - Android/Chrome -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#F29C11">
+  <!-- PWA - iOS (Suporte legacy + moderno) -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Memory Game">
+  <link rel="apple-touch-icon" href="/images/logo-192.png">
+  <script defer src="./js/login.js"></script>
+  <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+  <audio controls>
+    <source src="./audio/O Que Eu Quero é Ser Rei - O Rei Leão (1994) - VeryMad (youtube).mp3" type="audio/mp3">
+    Seu navegador não suporta este recurso!
+  </audio>
+  <title>Memory Game | Login</title>
+</head>
+
+<body>
+
+  <form class="login-form">
+
+    <div class="login__header">
+      <img src="./images/logo.png" alt="logo">
+      <img src="./images/pedradorei.png" alt="Pedra do Rei">
+      <h1>Memory Game</h1>
+    </div>
+
+    <input type="text" placeholder="Name" class="login__input">
+    <button type="submit" class="login__button">Play</button>
+
+  </form>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .then(registration => {
+            console.log('Service Worker registrado com sucesso!', registration.scope);
+          })
+          .catch(error => {
+            console.log('Erro no registro do Service Worker:', error);
+          });
+      });
+    }
+  </script>
+
+</body>
+
+</html>

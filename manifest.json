@@ -1,0 +1,64 @@
+{
+  "name": "Memory Game - O Rei Leão",
+  "short_name": "Memory Game",
+  "description": "Jogo da memória com personagens do Rei Leão",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EFD9B4",
+  "theme_color": "#F29C11",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/images/logo-72.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/logo-96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/logo-144.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Jogar Agora",
+      "short_name": "Jogar",
+      "description": "Iniciar nova partida",
+      "url": "/",
+      "icons": [{ "src": "/images/logo-96.png", "sizes": "96x96" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/screenshot-mobile.png",
+      "sizes": "800x1216",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Tela de jogo no celular"
+    },
+    {
+      "src": "/images/screenshot-desktop.png",
+      "sizes": "999x868",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Tela de jogo no desktop"
+    }
+  ]
+}
